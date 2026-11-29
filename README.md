@@ -1,1 +1,1 @@
-connect: dipcb05
+Connect: [dippendicular](https://github.com/dippendicular)
